@@ -13,7 +13,7 @@ import re
 import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-SITE = 'https://merekeatrau.github.io/'
+SITE = 'https://mereke-atrauov.art/'
 CYR = re.compile('[А-Яа-яЁё]')
 # Yandex mark in the header: «Я» on Russian pages, «Y» (logo_en.svg) on English ones
 LOGO_RU = 'M148.321 208.13H175.481V52.1299H135.975C96.246 52.1299 75.3712 72.5558 75.3712 102.633C75.3712 126.651 86.8186 140.792 107.245 155.382L71.7798 208.13H101.184L140.689 149.097L126.997 139.894C110.387 128.671 102.306 119.917 102.306 101.062C102.306 84.4522 113.978 73.2292 136.2 73.2292H148.321V208.13Z'
