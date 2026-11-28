@@ -572,8 +572,8 @@
   "en": "<h1>Yandex Music<br>banner builder</h1>"
  },
  {
-  "ru": "Раньше перформанс-креативы к&nbsp;релизам делали подрядчики. Я&nbsp;спроектировал 8&nbsp;раскладок и&nbsp;правила, по&nbsp;которым один макет сразу собирается в&nbsp;четырёх форматах. ИИ&nbsp;удаляет фон с&nbsp;фото из&nbsp;медиакита, генерирует варианты по&nbsp;промпту и&nbsp;проверяет макет.",
-  "en": "Performance creatives for releases used to be made by contractors. I designed 8 layouts and the rules that build one design in four formats at once. AI removes the background from media-kit photos, generates variants from a prompt and checks the layout."
+  "ru": "Раньше перформанс-креативы к&nbsp;релизам собирали подрядчики. Я&nbsp;спроектировал конструктор: 8&nbsp;раскладок и&nbsp;правила, по&nbsp;которым один макет сразу собирается в&nbsp;четырёх форматах. ИИ&nbsp;удаляет фон с&nbsp;фото из&nbsp;медиакита, генерирует варианты по&nbsp;промпту и&nbsp;достраивает изображение под&nbsp;нужный размер. Отдельный модуль проверяет макет на&nbsp;соответствие гайдлайну: нейросеть прямо в&nbsp;браузере распознаёт даже фирменный шрифт. Готовые баннеры выгружаются во&nbsp;всех форматах разом.",
+  "en": "Performance creatives for releases used to be put together by contractors. I designed the builder: 8 layouts and the rules that build one design in four formats at once. AI removes the background from media-kit photos, generates variants from a prompt and extends the image to the size needed. A separate module checks the layout against the guidelines: a neural network right in the browser even recognises the brand typeface. Finished banners export in every format at once."
  },
  {
   "ru": "10–15 релизов в&nbsp;месяц<br>без подрядчиков",
@@ -584,8 +584,8 @@
   "en": "<h1>Yandex Books<br>builder</h1>"
  },
  {
-  "ru": "Шаблоны для&nbsp;регулярных задач: публикации в&nbsp;ОПК, <span class=\"nowrap\">Always-On</span> сториз, пуши и&nbsp;сплеши для&nbsp;Kcell.",
-  "en": "Templates for recurring tasks: publications in the OPK feed, always-on stories, push notifications and splash screens for Kcell."
+  "ru": "Шаблоны для&nbsp;регулярных задач: публикации в&nbsp;ОПК, <span class=\"nowrap\">Always-On</span> сториз, пуши и&nbsp;сплеши для&nbsp;Kcell. Загружаешь обложки книг, и&nbsp;инструмент сам раскладывает их по&nbsp;всем форматам: из&nbsp;четырёх иллюстраций сразу получается 10&nbsp;баннеров для&nbsp;ОПК, а&nbsp;сториз собираются на&nbsp;казахском и&nbsp;русском одновременно.",
+  "en": "Templates for recurring tasks: publications in the OPK feed, always-on stories, push notifications and splash screens for Kcell. Upload book covers and the tool lays them out across every format: four illustrations turn into 10 banners for the OPK feed at once, and stories are built in Kazakh and Russian at the same time."
  },
  {
   "ru": "<span class=\"ph-ai\">ИИ</span>",
