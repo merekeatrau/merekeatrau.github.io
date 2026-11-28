@@ -105,7 +105,7 @@
 			<div class="page_content clearfix" data-elementresizer data-resize-parent>
 				<projectcontent><div class="ph-header">
 	<div class="ph-bio"><h1><a href="./" rel="home_page">Мереке Атрауов</a>, коммуникационный дизайнер<br>из Алматы, работающий <span class="nowrap">в&nbsp;<svg class="ya-logo" viewBox="0 0 260 260" xmlns="http://www.w3.org/2000/svg" aria-label="Яндекс"><rect width="260" height="260" rx="130" fill="currentColor"/><path d="M148.321 208.13H175.481V52.1299H135.975C96.246 52.1299 75.3712 72.5558 75.3712 102.633C75.3712 126.651 86.8186 140.792 107.245 155.382L71.7798 208.13H101.184L140.689 149.097L126.997 139.894C110.387 128.671 102.306 119.917 102.306 101.062C102.306 84.4522 113.978 73.2292 136.2 73.2292H148.321V208.13Z" fill="#fff"/></svg>&nbsp;Яндексе.</span></h1></div>
-	<div class="ph-links"><h1><a href="about" rel="history">Обо мне</a></h1><div class="ph-links-right"><h1><a href="contacts" rel="history">Контакты</a></h1><h1><a href="other" rel="history">Остальное</a></h1></div></div>
+	<div class="ph-links"><h1><a href="about" rel="history">Обо мне</a></h1><div class="ph-links-right"><h1><a href="ai" rel="history">ИИ-продакшн</a></h1><h1><a href="contacts" rel="history">Контакты</a></h1><h1><a href="other" rel="history">Остальное</a></h1></div></div>
 </div></projectcontent>
 			</div>
 
@@ -443,6 +443,9 @@ text-transform: uppercase;
     font-family: "Suisse Intl", "Helvetica Neue", Helvetica, sans-serif; font-size: 1.4rem; line-height: 1; white-space: nowrap;
     box-shadow: 0 2px 14px rgba(0, 0, 0, 0.12); opacity: 0; transform: translateY(0.4rem);
     transition: opacity 0.25s ease, transform 0.25s ease; pointer-events: none; }
+  .ph-ai { position: absolute; top: 0.9rem; right: 0.9rem; padding: 0.45em 0.7em; border-radius: 6px;
+    background: rgba(0, 0, 0, 0.55); color: #fff; -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px);
+    font-family: "Suisse Intl", "Helvetica Neue", Helvetica, sans-serif; font-size: 1.1rem; line-height: 1; pointer-events: none; }
   .ph-cta svg { width: 1.05em; height: 1.05em; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
   .ph-thumb > a:hover .ph-cta, .ph-thumb > a:focus-visible .ph-cta { opacity: 1; transform: none; }
   @media (hover: none) {
@@ -500,6 +503,8 @@ text-transform: uppercase;
     var root = document.querySelector('.ph-thumbs');
     var built = 0;
     // Pinterest-like pill on covers that open a case
+    // cases where AI did part of the work get a small «ИИ» mark
+    var AI = { 'street-khana': 1, 'prod-by': 1 };
     function cta(href) {
       return '<span class="ph-cta"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8.5 7H17v8.5"/></svg>' +
         (href === 'other' ? 'Посмотреть остальное' : 'Посмотреть кейс') + '</span>';
@@ -522,6 +527,7 @@ text-transform: uppercase;
         item.className = 'ph-thumb';
         var inner = '<div style="aspect-ratio:' + r[0] + ' / ' + r[1] + '">' +
           (r[2] ? '<img data-src="' + r[2] + '" width="' + r[0] + '" height="' + r[1] + '" alt="">' : '') +
+          (AI[r[3]] ? '<span class="ph-ai">ИИ</span>' : '') +
           (r[3] ? cta(r[3]) : '') +
           '</div>';
         item.innerHTML = r[3] ? '<a href="' + r[3] + '">' + inner + '</a>' : inner;

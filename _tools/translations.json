@@ -534,5 +534,69 @@
  {
   "ru": "Звук",
   "en": "Sound"
+ },
+ {
+  "ru": "<a href=\"ai\" rel=\"history\">ИИ-продакшн</a>",
+  "en": "<a href=\"ai\" rel=\"history\">AI Production</a>"
+ },
+ {
+  "ru": "<h1>ИИ-продакшн</h1>",
+  "en": "<h1>AI Production</h1>"
+ },
+ {
+  "ru": "ИИ-продакшн — Мереке Атрауов",
+  "en": "AI Production — Mereke Atrauov"
+ },
+ {
+  "ru": "Инструменты на Claude Code, которые заменили подрядчиков в производстве креативов Яндекс Музыки и Яндекс Книг.",
+  "en": "Tools built in Claude Code that replaced contractors in creative production for Yandex Music and Yandex Books."
+ },
+ {
+  "ru": "Собираю на&nbsp;Claude Code инструменты, которые заменили подрядчиков в&nbsp;производстве креативов Яндекс Музыки и&nbsp;Яндекс Книг. У&nbsp;каждого инструмента ниже: что делает ИИ, а&nbsp;что решаю я.",
+  "en": "I build tools in Claude Code that replaced contractors in creative production for Yandex Music and Yandex Books. For each tool below: what AI does and what I decide."
+ },
+ {
+  "ru": "<h1>Конструктор плейлистов</h1>",
+  "en": "<h1>Playlist builder</h1>"
+ },
+ {
+  "ru": "Раньше обложки, брендирование и&nbsp;сторис плейлистов для&nbsp;Казахстана и&nbsp;Узбекистана делало агентство. Я&nbsp;спроектировал шаблоны семи форматов, от&nbsp;обложки до&nbsp;прероллов, и&nbsp;собрал инструмент на&nbsp;Claude Code. ИИ&nbsp;кадрирует фото артиста по&nbsp;лицу и&nbsp;при необходимости удаляет фон.",
+  "en": "Playlist covers, branding and stories for Kazakhstan and Uzbekistan used to be made by an agency. I designed templates for seven formats, from covers to pre-rolls, and built the tool in Claude Code. AI crops the artist photo around the face and removes the background when needed."
+ },
+ {
+  "ru": "Отказались от&nbsp;агентства:<br>минус $20&nbsp;000 в&nbsp;год",
+  "en": "Dropped the agency:<br>$20,000 saved a year"
+ },
+ {
+  "ru": "<h1>Конструктор баннеров<br>Яндекс Музыки</h1>",
+  "en": "<h1>Yandex Music<br>banner builder</h1>"
+ },
+ {
+  "ru": "Раньше перформанс-креативы к&nbsp;релизам делали подрядчики. Я&nbsp;спроектировал 8&nbsp;раскладок и&nbsp;правила, по&nbsp;которым один макет сразу собирается в&nbsp;четырёх форматах. ИИ&nbsp;удаляет фон с&nbsp;фото из&nbsp;медиакита, генерирует варианты по&nbsp;промпту и&nbsp;проверяет макет.",
+  "en": "Performance creatives for releases used to be made by contractors. I designed 8 layouts and the rules that build one design in four formats at once. AI removes the background from media-kit photos, generates variants from a prompt and checks the layout."
+ },
+ {
+  "ru": "10–15 релизов в&nbsp;месяц<br>без подрядчиков",
+  "en": "10–15 releases a month<br>without contractors"
+ },
+ {
+  "ru": "<h1>Конструктор<br>Яндекс Книг</h1>",
+  "en": "<h1>Yandex Books<br>builder</h1>"
+ },
+ {
+  "ru": "Шаблоны для&nbsp;регулярных задач: публикации в&nbsp;ОПК, <span class=\"nowrap\">Always-On</span> сториз, пуши и&nbsp;сплеши для&nbsp;Kcell.",
+  "en": "Templates for recurring tasks: publications in the OPK feed, always-on stories, push notifications and splash screens for Kcell."
+ },
+ {
+  "ru": "<span class=\"ph-ai\">ИИ</span>",
+  "en": "<span class=\"ph-ai\">AI</span>"
+ },
+ {
+  "ru": "Работы, которые не&nbsp;стали отдельными кейсами: дизайн и&nbsp;<span class=\"nowrap\">арт-дирекшн</span>.",
+  "en": "Work that didn’t become separate cases: design and art direction."
+ },
+ {
+  "ru": "Работы, которые не стали отдельными кейсами: дизайн и арт-дирекшн.",
+  "en": "Work that didn’t become separate cases: design and art direction."
  }
 ]
